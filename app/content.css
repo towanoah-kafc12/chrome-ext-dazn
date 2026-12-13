@@ -2,8 +2,8 @@ html.dazn-wide-player-root .dazn-wide-player-candidate {
   max-width: none !important;
 }
 
-html.dazn-wide-player-root [data-test-id="HEADER"],
-html.dazn-wide-player-root header {
+/* 番組タイルの画像も header 要素に入っている。 */
+html.dazn-wide-player-root [data-test-id="HEADER"] {
   position: fixed !important;
   top: 0 !important;
   left: 0 !important;
@@ -16,8 +16,7 @@ html.dazn-wide-player-root header {
   pointer-events: none !important;
 }
 
-html.dazn-wide-player-root.dazn-wide-player-header-hover [data-test-id="HEADER"],
-html.dazn-wide-player-root.dazn-wide-player-header-hover header {
+html.dazn-wide-player-root.dazn-wide-player-header-hover [data-test-id="HEADER"] {
   opacity: 1 !important;
   transform: translateY(0) !important;
   pointer-events: auto !important;
@@ -72,6 +71,10 @@ html.dazn-wide-player-root .dazn-wide-player {
   max-width: 100% !important;
   margin-left: auto !important;
   margin-right: auto !important;
+}
+
+html.dazn-wide-player-root.dazn-wide-player-fullscreen [data-target="player-layout"] + aside {
+  display: none !important;
 }
 
 html.dazn-wide-player-root.dazn-wide-player-fullscreen [data-target="player-layout"] {

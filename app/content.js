@@ -196,7 +196,7 @@
   }
 
   function getHeaderHoverZoneHeight() {
-    const header = document.querySelector('[data-test-id="HEADER"], header');
+    const header = document.querySelector('[data-test-id="HEADER"]');
 
     if (!header) {
       return 48;
